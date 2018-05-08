@@ -1,1 +1,1 @@
-Welcome to the YUBA wiki!
+Welcome to ようこそ YUBA wiki!
