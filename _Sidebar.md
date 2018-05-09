@@ -25,3 +25,5 @@
 # オプション
 [ステップ数の指定](https://github.com/toyaku-phys/YUBA/wiki/ステップ数の指定)
 
+[Bead の直径の指定](https://github.com/toyaku-phys/YUBA/wiki/Bead の直径の指定)
+
