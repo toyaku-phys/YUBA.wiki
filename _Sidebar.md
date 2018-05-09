@@ -23,3 +23,5 @@
 # モード
 
 # オプション
+[ステップ数の指定](https://github.com/toyaku-phys/YUBA/wiki/ステップ数の指定)
+
