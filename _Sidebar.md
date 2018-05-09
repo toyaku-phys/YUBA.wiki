@@ -27,3 +27,4 @@
 
 [Beadの直径の指定](https://github.com/toyaku-phys/YUBA/wiki/Bead-の直径の指定)
 
+[Bondの直径の指定](https://github.com/toyaku-phys/YUBA/wiki/Bondの直径の指定)
