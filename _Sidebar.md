@@ -17,6 +17,9 @@
 [Bond](https://github.com/toyaku-phys/YUBA/wiki/Bond)
 
 [Cell](https://github.com/toyaku-phys/YUBA/wiki/Cell)
+
+[スカラー値](https://github.com/toyaku-phys/YUBA/wiki/スカラー値)
+
 # モード
 
 # オプション
