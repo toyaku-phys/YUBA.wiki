@@ -1,1 +1,1 @@
-[boost](https://www.boost.org/)
+[boost](https://www.boost.org/)はC++の準標準ライブラリであり、YUBA になくてはならない存在です。
