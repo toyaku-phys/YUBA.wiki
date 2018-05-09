@@ -11,6 +11,8 @@
 
 [Triangle](https://github.com/toyaku-phys/YUBA/wiki/Triangle)
 
+[Bead](https://github.com/toyaku-phys/YUBA/wiki/Bead)
+
 # タグ
 
 # モード
