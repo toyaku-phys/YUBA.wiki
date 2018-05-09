@@ -30,3 +30,5 @@
 [Bondの直径の指定](https://github.com/toyaku-phys/YUBA/wiki/Bondの直径の指定)
 
 [周期境界条件の指定](https://github.com/toyaku-phys/YUBA/wiki/周期境界条件の指定)
+
+[並行処理の設定](https://github.com/toyaku-phys/YUBA/wiki/並行処理の設定)
